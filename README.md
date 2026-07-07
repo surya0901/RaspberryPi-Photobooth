@@ -35,7 +35,7 @@ sudo apt install -y python3-picamera2 python3-pil python3-pip python3-venv git r
 
 ```bash
 cd ~
-git clone https://github.com/surya0901/RaspberryPi-Photobooth photobooth
+git clone https://github.com/surya0901/RaspberryPi-Photobooth.git photobooth
 cd photobooth
 python3 -m venv venv --system-site-packages
 source venv/bin/activate
