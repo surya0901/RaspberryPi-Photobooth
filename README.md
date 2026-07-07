@@ -20,10 +20,6 @@ A Raspberry Pi 5 photobooth with live preview, touchscreen UI, and thermal recei
 - 12V LiPo battery + 12V to 5V DC-DC converter (printer power)
 
 
-Thermal printer: [Mini Thermal Receipt Printer (The Pi Hut)](https://thepihut.com/products/mini-thermal-receipt-printer?srsltid=AfmBOoqyFy_vYgifQd-CT2KruQv0nRyC9_tgL9VE92RPIDdgnvrLr6e5)
-
-See [`docs/hardware.md`](docs/hardware.md) for wiring details.
-
 ## Software setup
 
 ### 1. Flash Raspberry Pi OS (64-bit) and enable SSH/Wi-Fi via Pi Imager.
